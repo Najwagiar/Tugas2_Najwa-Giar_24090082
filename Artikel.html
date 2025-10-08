@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fenomena Burnout di Kalangan Gen Z</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #fdfbfb, #f5f5f5, #f7f2f9);
+      color: #333;
+      line-height: 1.8;
+    }
+
+    header {
+      background: linear-gradient(135deg, #cdb4db, #ffc8dd, #ffafcc);
+      color: #333;
+      text-align: center;
+      padding: 2.5em 0;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    }
+    header h1 { margin: 0; font-size: 2.2em; }
+    nav { margin-top: 15px; }
+    nav a {
+      color: #5c374c;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 600;
+      transition: color 0.3s ease, transform 0.2s ease;
+    }
+    nav a:hover { color: #a4133c; transform: scale(1.1); }
+    nav a.active { color: #a4133c; border-bottom: 2px solid #a4133c; padding-bottom: 3px; }
+
+    main {
+      max-width: 950px;
+      margin: 50px auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    }
+    article h2 { color: #a4133c; margin-top: 0; font-size: 1.9em; }
+    p { text-align: justify; margin-bottom: 1em; }
+
+    figure { text-align: center; margin: 30px 0; }
+    figure img {
+      border-radius: 12px;
+      max-width: 100%;
+      height: auto;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    figure img:hover { transform: scale(1.02); box-shadow: 0 8px 22px rgba(0,0,0,0.15); }
+    figcaption { font-size: 0.9em; color: #6b6b6b; margin-top: 8px; }
+
+    aside {
+      background: #fff0f3;
+      padding: 18px 22px;
+      border-left: 5px solid #a4133c;
+      border-radius: 12px;
+      margin: 35px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    aside h3 { margin-top: 0; color: #a4133c; }
+    aside a { color: #c9184a; text-decoration: none; }
+    aside a:hover { text-decoration: underline; }
+
+    .menu-section { display: none; animation: fadeIn 0.6s ease-in-out; }
+    .menu-section.active { display: block; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ======== GALERI ======== */
+    .judul-galeri {
+      text-align: center;
+      color: #a4133c;
+      margin: 30px 0;
+      font-size: 1.5em;
+    }
+    .galeri {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .galeri figure {
+      background: #fff9fa;
+      border-radius: 14px;
+      padding: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .galeri figure:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .galeri figcaption {
+      color: #555;
+      font-size: 0.9em;
+      margin-top: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: linear-gradient(135deg, #ffc8dd, #cdb4db);
+      color: #4a4a4a;
+      margin-top: 60px;
+      font-size: 0.9em;
+      border-top: 3px solid #f8d7da;
+      box-shadow: 0 -3px 10px rgba(0,0,0,0.05);
+    }
+    footer p { margin: 5px 0; }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.6em; }
+      main { padding: 25px; margin: 25px; }
+      figure img { border-radius: 10px; }
+    }
+  </style>
+
+  <script>
+    function showSection(id, link) {
+      const sections = document.querySelectorAll(".menu-section");
+      sections.forEach(s => s.classList.remove("active"));
+      const links = document.querySelectorAll("nav a");
+      links.forEach(a => a.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      link.classList.add("active");
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>Fenomena Burnout di Kalangan Gen Z</h1>
+    <nav>
+      <a href="#" class="active" onclick="showSection('home', this)">Home</a>
+      <a href="#" onclick="showSection('kategori', this)">Kategori</a>
+      <a href="#" onclick="showSection('tentang', this)">Tentang</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="menu-section active">
+      <article>
+        <h2>Burnout: Tantangan Baru untuk Generasi Z</h2>
+        <p><strong>Penulis:</strong> Najwa | <em>4 Oktober 2025</em></p>
+
+        <figure>
+          <img src="https://img.freepik.com/free-vector/employee-burnout-concept-illustration_114360-8235.jpg" alt="Ilustrasi Burnout">
+          <figcaption>Ilustrasi generasi muda mengalami burnout akibat tekanan kerja dan sosial.</figcaption>
+        </figure>
+
+        <p>Fenomena <strong>burnout</strong> semakin sering terjadi pada generasi Z. Tekanan akademik, pekerjaan, hingga ekspektasi sosial membuat mereka rentan merasa kelelahan mental dan emosional.</p>
+
+        <p>Burnout bukan hanya sekadar rasa lelah, melainkan kondisi kehabisan energi yang bisa memengaruhi kesehatan mental, motivasi, bahkan produktivitas.</p>
+
+        <aside>
+          <h3>Baca Juga:</h3>
+          <ul>
+            <li><a href="#">Cara Mengatasi Burnout untuk Mahasiswa</a></li>
+            <li><a href="#">Tips Menjaga Keseimbangan Hidup & Kerja</a></li>
+            <li><a href="#">Mengapa Generasi Z Rentan Burnout?</a></li>
+          </ul>
+        </aside>
+
+        <h3 class="judul-galeri">Galeri Foto Terkait</h3>
+        <div class="galeri">
+          <figure>
+            <img src="https://optiktunggal.com/img/article/A220225012022-09-13_15_34_57.jpg" alt="Gen Z lelah karena pekerjaan online">
+            <figcaption>Anak muda kelelahan setelah berjam-jam bekerja di depan laptop.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQfL-U4c4b2xlYROKljQqcPC6P9suXAbtwcbwuNqpXiinSrlvi5H4KgtrMGJmYvYF4uXI&usqp=CAU" alt="Burnout karena tekanan sosial">
+            <figcaption>Burnout juga muncul akibat tekanan sosial dan ekspektasi tinggi.</figcaption>
+          </figure>
+
+          <figure>
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgG5OSBPSpYvNngDQAr25CFoFBbJOI7R0NTTmzKhR8VY0nsv32WlxdzNXcH7juwPg15_l33ZKnmkIl4TCauwl69r52cDNWhKM2jetR7SqHkBRTzx_9CTERFrqaCL6KtLrvuj3XrMqxybEj6aIvdJdK460fDWjZNM5lu2uHo08bNiWY66doSfxxTQOs0W9So/s451/Picture2mmm.jpg" alt="Mahasiswa burnout">
+            <figcaption>Mahasiswa kelelahan dan kehilangan fokus saat belajar.</figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- KATEGORI -->
+    <section id="kategori" class="menu-section">
+      <h2>Kategori Artikel</h2>
+      <ul>
+        <li><strong>Kesehatan Mental:</strong> Isu burnout, stres, dan cara mengatasinya.</li>
+        <li><strong>Pendidikan:</strong> Tantangan akademik dan dampaknya pada generasi Z.</li>
+        <li><strong>Karier & Pekerjaan:</strong> Tekanan kerja di era digital.</li>
+        <li><strong>Sosial & Budaya:</strong> Ekspektasi sosial dan pengaruh media digital.</li>
+      </ul>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="menu-section">
+      <h2>Tentang Website Ini</h2>
+      <p>Website ini dibuat oleh <strong>Najwa</strong> sebagai bagian dari tugas mata kuliah <em>Pemrograman Web Dasar</em>.</p>
+      <p>Tujuannya adalah memberikan contoh artikel dengan struktur HTML5 yang responsif dan menarik dengan tema fenomena burnout di kalangan generasi Z.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Najwa | Universitas Harkat Negeri</p>
+    <p>Artikel ini ditulis sebagai bagian dari tugas mata kuliah Pemrograman Web Dasar.</p>
+    <p>
+      <strong>Hubungi Kontak:</strong><br>
+      Email: <a href="mailto:najwagiar@gmail.com">najwagiar@gmail.com</a> | 
+      WhatsApp: <a href="https://wa.me/6281234567890" target="_blank">+62 812-3456-7890</a>
+    </p>
+  </footer>
+</body>
+</html>
